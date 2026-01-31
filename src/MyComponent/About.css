@@ -1,0 +1,132 @@
+/* PAGE LAYOUT --------------------------------------- */
+
+.about-section {
+  display: flex;
+  gap: 80px;
+  padding: 20px 120px;
+  background: #f8f0f5;
+  align-items: flex-start;   /* FIX */
+  justify-content: center;
+}
+
+
+.about-left {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  margin-top: 0; /* FIX */
+}
+
+
+.about-right {
+  flex: 2;
+  padding-top: 0; /* FIX */
+}
+
+
+/* ANIMATION ----------------------------------------- */
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.fadeIn {
+  animation: fadeInUp 0.9s ease-out;
+}
+
+/* LEFT SIDE (IMAGE) --------------------------------- */
+
+
+.about-img {
+  width: 260px;
+  border-radius: 14px;
+  border: 2px solid #e8d9ff;
+  box-shadow: 0px 10px 25px rgba(0,0,0,0.15);
+  transition: 0.3s;
+}
+
+.about-img:hover {
+  transform: scale(1.03);
+}
+
+/* RIGHT SIDE (TEXT) --------------------------------- */
+
+
+.about-title {
+  font-size: 40px;
+  color: #4a2b6e;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.about-text {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 16px;
+  max-width: 700px;
+}
+
+/* SKILLS -------------------------------------------- */
+
+.skills-title {
+  font-size: 22px;
+  margin-top: 28px;
+  color: #6a1b9a;
+  font-weight: 600;
+}
+
+.skills-tag-box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.skill-tag {
+  background: #f3e8ff;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: #4a2b6e;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  transition: 0.2s ease-in-out;
+}
+
+.skill-tag:hover {
+  background: #e8d9ff;
+  transform: translateY(-2px);
+}
+
+/* EDUCATION ----------------------------------------- */
+
+.education-card {
+  margin-top: 20px;
+  background: #faf6ff;
+  padding: 18px 22px;
+  border-radius: 12px;
+  border-left: 4px solid #b892ff;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.07);
+  max-width: 350px;
+}
+
+.education-card h4 {
+  margin: 0;
+  font-size: 18px;
+  color: #4a2b6e;
+  font-weight: 600;
+}
+
+.education-card p {
+  margin: 5px 0;
+  font-size: 15px;
+  color: #6a6a6a;
+}
+
+.edu-year {
+  font-size: 14px;
+  color: #934ed3;
+  font-weight: 600;
+}

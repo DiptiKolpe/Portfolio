@@ -1,0 +1,115 @@
+/* FADE-IN ANIMATION */
+@keyframes fadeIn {
+  from { 
+    opacity: 0; 
+    transform: translateY(20px); 
+  }
+  to { 
+    opacity: 1; 
+    transform: translateY(0); 
+  }
+}
+
+/* MAIN SECTION */
+.contact-section {
+  background: linear-gradient(to bottom right, #f7ecf8, #f2e6ff);
+  padding: 50px 0 90px 0;  /* top spacing reduced */
+  display: flex;
+  justify-content: center;
+}
+
+/* WHITE CARD */
+.contact-container {
+  background: #ffffff;
+  padding: 15px 55px;
+  border-radius: 18px;
+  max-width: 700px;
+  width: 40%;
+  box-shadow: 0px 10px 35px rgba(0, 0, 0, 0.12);
+  border: 1px solid #f1dfff;
+  animation: fadeIn 0.8s ease-out;
+}
+
+/* TITLE */
+.contact-title {
+  font-size: 40px;
+  font-weight: 700;
+  color: #4a2b6e;
+  margin-bottom: 10px;
+  text-align: center;
+  letter-spacing: 1px;
+  text-shadow: 0px 2px 6px rgba(136, 63, 191, 0.2);
+}
+
+/* SUBTITLE */
+.contact-subtitle {
+  font-size: 17px;
+  color: #6f6185;
+  margin-bottom: 40px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* FORM */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* LABEL */
+.form-group label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #5d3c7f;
+  margin-bottom: 6px;
+}
+
+/* INPUT & TEXTAREA */
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 15px;
+  border-radius: 12px;
+  border: 1px solid #dfcafd;
+  background: #faf5ff;
+  font-size: 16px;
+  color: #4a3d5a;
+  outline: none;
+  transition: 0.3s ease-in-out;
+}
+
+/* HOVER EFFECT */
+.form-group input:hover,
+.form-group textarea:hover {
+  background: #fff8ff;
+}
+
+/* FOCUS EFFECT */
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #b38aff;
+  box-shadow: 0 0 8px rgba(178, 140, 255, 0.6);
+  background: #fff;
+}
+
+/* BUTTON */
+.contact-btn {
+  background: linear-gradient(to right, #b892ff, #a774ff);
+  color: #fff;
+  padding: 14px 20px;
+  border-radius: 12px;
+  font-size: 17px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  margin-top: 10px;
+}
+
+.contact-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(152, 102, 255, 0.4);
+  opacity: 0.95;
+}
